@@ -6,4 +6,4 @@ FROM showtimes s
 WHERE s.price >= 90000
   AND s.price <= 110000
   AND s.available_seats >= 1
-ORDER BY s.price DESC , s.start_time ASC;
+ORDER BY s.price DESC, s.start_time ASC;
